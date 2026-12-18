@@ -1,0 +1,49 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.abdozakaria.lanwebapp'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.abdozakaria.lanwebapp'
+        minSdk 21
+        // 34 on purpose: keeps the classic (non edge-to-edge) window layout on Android 15/16
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+
+    // Fixed signing key so that every new build installs OVER the previous one
+    // (a personal sideloaded app, not for the Play Store).
+    signingConfigs {
+        release {
+            storeFile file('release.keystore')
+            storePassword 'lanwebapp'
+            keyAlias 'lanwebapp'
+            keyPassword 'lanwebapp'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

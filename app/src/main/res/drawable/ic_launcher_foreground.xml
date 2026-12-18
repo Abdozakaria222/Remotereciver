@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- browser window body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,34h48a4,4 0 0,1 4,4v32a4,4 0 0,1 -4,4h-48a4,4 0 0,1 -4,-4v-32a4,4 0 0,1 4,-4z" />
+
+    <!-- title bar -->
+    <path
+        android:fillColor="#BBDEFB"
+        android:pathData="M30,34h48a4,4 0 0,1 4,4v8h-56v-8a4,4 0 0,1 4,-4z" />
+
+    <!-- three dots in the title bar -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M32.2,40a1.8,1.8 0 1,0 3.6,0a1.8,1.8 0 1,0 -3.6,0z" />
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M38.2,40a1.8,1.8 0 1,0 3.6,0a1.8,1.8 0 1,0 -3.6,0z" />
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M44.2,40a1.8,1.8 0 1,0 3.6,0a1.8,1.8 0 1,0 -3.6,0z" />
+
+    <!-- globe -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1565C0"
+        android:strokeWidth="1.8"
+        android:pathData="M45,60a9,9 0 1,0 18,0a9,9 0 1,0 -18,0z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1565C0"
+        android:strokeWidth="1.8"
+        android:pathData="M45,60h18" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1565C0"
+        android:strokeWidth="1.8"
+        android:pathData="M54,51a4.5,9 0 1,0 0,18a4.5,9 0 1,0 0,-18z" />
+</vector>
